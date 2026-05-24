@@ -1,0 +1,6 @@
+customer_id,full_name,email,phone,city,risk_category
+CUS3003,Jose Jones          ,                                ,9823756669,Pokhara   ,Medium
+CUS3004,Kristi Reid         ,rochadavid@hotmail.com          ,abc123    ,Kathmandu ,Low   
+CUS3081,Jeffrey Stewart     ,                                ,9887736262,Kathmandu ,Medium
+CUS3121,Reginald Taylor     ,joelchase@downs.com             ,98ABCD!!  ,Chitwan   ,High  
+CUS3171,Chelsey Jensen      ,xpatrick@gmail.com              ,9837760841,Chitwan   ,      

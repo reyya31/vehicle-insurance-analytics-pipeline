@@ -1,0 +1,3 @@
+policy_id,vehicle_id,customer_id,policy_type,start_date,end_date,premium_amount,insurer,policy_status
+POL1002,VEH2002,CUS3002,Third-party  ,2023-08-26,2024-08-25,-5000,Everest General Insurance,Expired  
+POL1031,VEH2031,CUS3031,Comprehensive,2025-08-29,2026-08-29,-9999,Everest General Insurance,Active   

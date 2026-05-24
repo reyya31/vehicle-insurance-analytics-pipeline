@@ -1,0 +1,194 @@
+customer_id,full_name,email,phone,city,risk_category
+CUS3002,Suzanne Ortega      ,lori89@ford-king.com            ,9895822412,Pokhara   ,Low   
+CUS3005,Matthew Colon       ,xclark@lambert.com              ,9841227216,Kathmandu ,Medium
+CUS3006,Kevin Smith         ,ygarcia@fitzpatrick-adams.net   ,9897226012,Chitwan   ,Low   
+CUS3007,Ashley Gillespie    ,pgaines@hughes.com              ,9889089901,Butwal    ,Medium
+CUS3008,Wanda Cohen         ,ruizderek@nguyen-harris.org     ,9810872248,Lalitpur  ,Medium
+CUS3009,Mary Peterson       ,smcintosh@davis-lindsey.net     ,9855667651,Butwal    ,Low   
+CUS3010,Pamela Patterson    ,kimberly48@hotmail.com          ,9855176955,Pokhara   ,Low   
+CUS3011,Kiara Green         ,smithsean@gonzalez.com          ,9822981052,Dharan    ,Medium
+CUS3012,Heather Turner      ,gibsonmelissa@thompson.com      ,9891030736,Butwal    ,Medium
+CUS3013,Melissa Clark       ,rriggs@gray-thomas.com          ,9871662963,Pokhara   ,High  
+CUS3014,Gregory Perez       ,andrea07@barr-grant.com         ,9860806024,Pokhara   ,Medium
+CUS3015,Terry Carr          ,orussell@francis-robbins.com    ,9894374605,Dharan    ,Medium
+CUS3016,Kimberly Harris     ,kevinchambers@harris.com        ,9819335534,Kathmandu ,Medium
+CUS3017,Marie Smith         ,solomonvernon@gmail.com         ,9848840994,Pokhara   ,High  
+CUS3018,Kelly Vance         ,bautistajessica@hotmail.com     ,9823556182,Chitwan   ,Low   
+CUS3019,Kelly Richardson MD ,dwaynehouse@yahoo.com           ,9895320121,Dharan    ,Low   
+CUS3020,Ryan Watson         ,xgreen@kennedy-anderson.com     ,9857683626,Biratnagar,Medium
+CUS3021,Jacqueline Wright   ,mcrosby@romero.org              ,9896977837,Pokhara   ,Medium
+CUS3022,Shannon Smith       ,carlysimon@hotmail.com          ,9832969840,Biratnagar,Low   
+CUS3023,Jaime Archer        ,jacqueline53@yu.com             ,9860929647,Butwal    ,High  
+CUS3024,Karen Douglas       ,caseyhubbard@rogers.biz         ,9895899313,Biratnagar,Medium
+CUS3025,Samantha Stone      ,arnoldcatherine@sexton-hall.com ,9817507864,Biratnagar,Medium
+CUS3026,Thomas Le           ,lisahoward@rodriguez-martin.net ,9852339391,Chitwan   ,Low   
+CUS3027,Rhonda Murphy       ,cookdaniel@yahoo.com            ,9838317637,Dharan    ,Low   
+CUS3028,Derek Simpson       ,olivia62@bauer.com              ,9877005685,Chitwan   ,High  
+CUS3029,Mark Collins        ,kspencer@hotmail.com            ,9896282117,Bhaktapur ,Low   
+CUS3030,Mary Johnston       ,hilllauren@yahoo.com            ,9828740864,Biratnagar,Medium
+CUS3031,David Webster       ,jeanettebowman@gmail.com        ,9882340307,Butwal    ,Medium
+CUS3032,Keith Wagner        ,zlewis@gmail.com                ,9867503414,Chitwan   ,Low   
+CUS3033,Dorothy Shaw        ,mbradley@yahoo.com              ,9828566572,Bhaktapur ,Low   
+CUS3034,Elizabeth Navarro   ,owalters@yahoo.com              ,9816323852,Pokhara   ,Low   
+CUS3035,Jo Morse            ,richard05@roberts-nunez.com     ,9831472420,Chitwan   ,Medium
+CUS3036,Mckenzie Craig      ,davismelissa@sanchez.biz        ,9861642594,Chitwan   ,Medium
+CUS3037,Megan Stewart       ,jonhampton@smith.biz            ,9872820592,Butwal    ,High  
+CUS3038,Amanda Bailey       ,carlsonjennifer@mclean-mayer.biz,9811540956,Pokhara   ,Medium
+CUS3039,Tara Thompson       ,rmills@hotmail.com              ,9882070937,Butwal    ,Medium
+CUS3040,Charles Schmitt     ,katie19@yahoo.com               ,9855657579,Pokhara   ,Low   
+CUS3041,Margaret Smith      ,kelseyjohnson@gmail.com         ,9831227574,Bhaktapur ,Low   
+CUS3042,Amanda Lara         ,lbrown@yahoo.com                ,9845351479,Lalitpur  ,Medium
+CUS3043,Erica Mcgee         ,brownmichael@flores.com         ,9824282218,Butwal    ,Medium
+CUS3044,Michael Frazier     ,richardschmidt@owens.com        ,9878137358,Biratnagar,Low   
+CUS3045,Kelly Reeves        ,graytimothy@montes-johnson.com  ,9831682744,Kathmandu ,Medium
+CUS3046,Mark Webb           ,thomas35@hotmail.com            ,9875579548,Kathmandu ,Low   
+CUS3047,Christopher Lewis   ,devin44@yahoo.com               ,9858718453,Butwal    ,Low   
+CUS3048,Robert Kim          ,james49@yahoo.com               ,9842329237,Pokhara   ,Low   
+CUS3049,John Olsen          ,michele67@welch.net             ,9875228535,Pokhara   ,High  
+CUS3050,Dr. Steven Hanna Jr.,cavery@gmail.com                ,9881498611,Lalitpur  ,Low   
+CUS3052,Donald Hernandez    ,greencarolyn@hernandez.biz      ,9891415657,Chitwan   ,High  
+CUS3053,Michelle Elliott    ,derekhoffman@hotmail.com        ,9882383095,Biratnagar,Medium
+CUS3054,Tracy Parker        ,watkinsmaria@hotmail.com        ,9863551839,Dharan    ,Low   
+CUS3055,Rhonda Morris       ,allison54@gmail.com             ,9879467853,Bhaktapur ,Low   
+CUS3056,Gabrielle Leblanc   ,justin63@gmail.com              ,9840158366,Pokhara   ,Low   
+CUS3057,Patrick Shannon     ,bhall@gmail.com                 ,9888961459,Biratnagar,Medium
+CUS3058,Mrs. Judith Wood DVM,blairtheresa@yahoo.com          ,9810965138,Pokhara   ,Medium
+CUS3059,Carlos Dodson       ,virginiadixon@brown-krause.org  ,9817901903,Biratnagar,Low   
+CUS3060,Mr. Lee Mills       ,abigailjohnson@dyer.com         ,9814216175,Dharan    ,Low   
+CUS3061,Monica May          ,storres@gmail.com               ,9841944441,Butwal    ,Medium
+CUS3062,Arthur Lopez        ,michael87@gmail.com             ,9838754377,Lalitpur  ,Medium
+CUS3063,Benjamin Chavez     ,avilajames@miller.com           ,9886644106,Bhaktapur ,Low   
+CUS3064,Melissa Ellis       ,raymond30@hotmail.com           ,9873481353,Chitwan   ,Low   
+CUS3065,Melinda Valdez      ,ochapman@brooks.org             ,9823009833,Chitwan   ,Low   
+CUS3066,Joe Price           ,davidlee@davis.com              ,9865177213,Bhaktapur ,High  
+CUS3067,Thomas Mendoza      ,mgarcia@gmail.com               ,9817270733,Pokhara   ,Low   
+CUS3068,Vincent Taylor      ,mtran@le.com                    ,9855540424,Pokhara   ,Low   
+CUS3069,Sarah Cortez        ,manderson@yahoo.com             ,9835529407,Bhaktapur ,Low   
+CUS3070,Shirley Boyd        ,robert75@ferguson.com           ,9834627347,Butwal    ,Low   
+CUS3071,Angela Miller       ,miguel30@gmail.com              ,9820117988,Bhaktapur ,Medium
+CUS3072,Sarah Schneider     ,jesse87@watts-stewart.net       ,9883863413,Pokhara   ,Low   
+CUS3073,Jennifer Davis      ,qroberts@yahoo.com              ,9882556484,Kathmandu ,High  
+CUS3074,Amanda Melton       ,carol27@long.com                ,9841726318,Lalitpur  ,Low   
+CUS3075,Chelsea Baker       ,colton45@hunt.com               ,9874606833,Biratnagar,High  
+CUS3076,Lisa Ross           ,madelineholmes@gmail.com        ,9817869910,Lalitpur  ,Low   
+CUS3077,Bruce Parker        ,fitzgeraldmelanie@juarez.net    ,9862401521,Butwal    ,High  
+CUS3078,Trevor Robinson     ,herreraelizabeth@hotmail.com    ,9871070189,Butwal    ,Low   
+CUS3079,Tammy White         ,dennismccarty@perez.net         ,9884593961,Bhaktapur ,Low   
+CUS3080,Kari Little         ,williamguerra@trevino.com       ,9849823450,Biratnagar,High  
+CUS3082,Dana Brown          ,cameronelliott@gmail.com        ,9817672593,Kathmandu ,Medium
+CUS3083,Richard Watson      ,traceyadams@montoya-lopez.biz   ,9877491435,Lalitpur  ,Low   
+CUS3084,Kenneth Holland     ,lisa59@combs.com                ,9878159587,Pokhara   ,High  
+CUS3085,Yvonne Hoover       ,billy45@yahoo.com               ,9819196777,Pokhara   ,Medium
+CUS3086,Gina Holt           ,qdaniels@gmail.com              ,9841568532,Chitwan   ,Low   
+CUS3087,Matthew Martin      ,marissaparrish@robinson.com     ,9886460539,Biratnagar,Medium
+CUS3088,Nathan Martinez     ,amanda75@hotmail.com            ,9815334035,Pokhara   ,Low   
+CUS3089,Gregory Mccall      ,yturner@carter.com              ,9888339168,Dharan    ,High  
+CUS3090,Hunter Spencer      ,gsmith@hunt.com                 ,9837415205,Dharan    ,Low   
+CUS3091,Lindsay Clark PhD   ,olivia28@howard.com             ,9863121477,Lalitpur  ,Medium
+CUS3092,Aaron Smith         ,jason74@gmail.com               ,9850264926,Bhaktapur ,Low   
+CUS3093,Ryan Williams       ,jason32@gmail.com               ,9819736572,Kathmandu ,Low   
+CUS3094,Nancy Fitzgerald    ,deborah09@gmail.com             ,9885563727,Pokhara   ,Low   
+CUS3095,Alicia Decker       ,sharon07@peters.com             ,9838609087,Butwal    ,Low   
+CUS3096,Shawn Hubbard       ,john57@gmail.com                ,9856843172,Pokhara   ,High  
+CUS3097,Juan White          ,jasmine70@gmail.com             ,9859597086,Butwal    ,Low   
+CUS3098,Barbara Woods       ,karenochoa@hotmail.com          ,9882909480,Butwal    ,Medium
+CUS3099,Christopher Hill    ,jason16@yahoo.com               ,9897775215,Kathmandu ,Medium
+CUS3100,Emily Wilson        ,vicki32@thompson.com            ,9884437458,Butwal    ,High  
+CUS3101,Theresa Snyder      ,tina62@gmail.com                ,9823903144,Lalitpur  ,Low   
+CUS3102,Courtney White      ,andrewlivingston@yahoo.com      ,9824366125,Lalitpur  ,Low   
+CUS3103,Suzanne Chavez      ,rodriguezdebra@ellis.org        ,9891178885,Biratnagar,Medium
+CUS3104,Barry Murray        ,johnsontracy@werner.net         ,9837326368,Butwal    ,Medium
+CUS3105,Michael Phillips    ,amcdonald@gmail.com             ,9843704923,Kathmandu ,Low   
+CUS3106,Michael Gonzales    ,hthompson@olson.com             ,9866851377,Butwal    ,Low   
+CUS3107,Dylan Young II      ,julieanderson@gmail.com         ,9854769200,Lalitpur  ,Medium
+CUS3108,Alfred Thompson     ,christopherelliott@mendoza-marks,9845159040,Lalitpur  ,Medium
+CUS3109,Andre Tucker        ,ngarza@villarreal-martinez.com  ,9884045292,Chitwan   ,Medium
+CUS3110,Kimberly Richard    ,dakotaingram@torres.com         ,9825015458,Pokhara   ,High  
+CUS3111,Mary Johnson        ,qrobinson@roberts.com           ,9830005727,Kathmandu ,Medium
+CUS3112,Michelle Carter     ,ryan00@richardson.info          ,9888183110,Lalitpur  ,Low   
+CUS3113,Natasha Taylor      ,qdelgado@king.com               ,9815614174,Butwal    ,Low   
+CUS3114,Raymond Reid        ,knightangela@yahoo.com          ,9815354599,Dharan    ,Low   
+CUS3115,Melissa Leach       ,stephen31@gomez.com             ,9843491314,Pokhara   ,Low   
+CUS3116,Rachel Nguyen       ,yorkregina@schneider.com        ,9885146293,Chitwan   ,High  
+CUS3117,Jason Harris        ,juliagarcia@yahoo.com           ,9830743797,Biratnagar,High  
+CUS3118,Mary Villarreal     ,maldonadocrystal@gomez-johnson.i,9833763566,Chitwan   ,Low   
+CUS3119,Madison Reed        ,ujuarez@gmail.com               ,9854585178,Chitwan   ,Medium
+CUS3120,Jacob Graham        ,sarahbrowning@yahoo.com         ,9843308443,Butwal    ,Low   
+CUS3122,Larry Hill          ,owebb@brown.org                 ,9873174945,Biratnagar,Low   
+CUS3123,Thomas Garza        ,kingsally@hotmail.com           ,9871780854,Dharan    ,Low   
+CUS3124,Dakota Cordova      ,michaelreese@hotmail.com        ,9840547349,Biratnagar,Low   
+CUS3125,Janet Thompson      ,gpham@malone.com                ,9835921441,Chitwan   ,Low   
+CUS3126,James Hernandez     ,jessica47@yahoo.com             ,9819317495,Butwal    ,Low   
+CUS3127,James Johnson       ,dwilliams@rosario-cook.info     ,9878371272,Chitwan   ,Medium
+CUS3128,Karina Perez        ,camachostacy@wade-olson.com     ,9881969657,Dharan    ,High  
+CUS3129,Amanda Miller       ,allenashley@smith.info          ,9825480907,Butwal    ,Low   
+CUS3130,Sara Tyler          ,bakertracey@yahoo.com           ,9845630292,Kathmandu ,Low   
+CUS3131,Mr. Benjamin Hall   ,marknunez@gmail.com             ,9868326160,Dharan    ,Medium
+CUS3132,Cindy Daniels       ,diane11@sanchez.com             ,9852101056,Chitwan   ,Medium
+CUS3133,Robert Bryan        ,daniel70@wright.com             ,9878642041,Pokhara   ,Low   
+CUS3134,Rachel Martinez     ,josephwilliams@brown.com        ,9887388337,Biratnagar,Low   
+CUS3135,Gerald Graham       ,jenniferdodson@flores.info      ,9868526649,Kathmandu ,Medium
+CUS3136,Julie White         ,simpsondaniel@yahoo.com         ,9882269803,Biratnagar,Low   
+CUS3137,Katie Houston       ,amaldonado@crawford-roach.com   ,9819391725,Dharan    ,Medium
+CUS3138,Peter Decker        ,timothy44@abbott.com            ,9899038359,Pokhara   ,Medium
+CUS3139,Angela Smith        ,lozanoabigail@cole-jackson.com  ,9850308572,Butwal    ,Medium
+CUS3140,Kimberly Smith      ,sotoashley@yahoo.com            ,9853779528,Chitwan   ,Medium
+CUS3141,Christine Schultz   ,dustinshaw@tran.com             ,9884411983,Lalitpur  ,Low   
+CUS3142,Brent Padilla       ,emitchell@greene-stewart.com    ,9899245317,Chitwan   ,Medium
+CUS3143,Jamie Moss          ,kelsey43@gmail.com              ,9833357554,Butwal    ,Low   
+CUS3144,Katie Johnson       ,robertsmatthew@gregory-nguyen.or,9810054484,Butwal    ,Low   
+CUS3145,Elizabeth Page      ,william83@yahoo.com             ,9867698610,Dharan    ,Low   
+CUS3146,Darren Edwards      ,nunezmary@terry-osborn.com      ,9869345683,Biratnagar,Medium
+CUS3147,Derek Holden        ,sandradavis@castillo.com        ,9832775593,Pokhara   ,Low   
+CUS3148,Joshua Flores       ,thomas87@hotmail.com            ,9899100953,Dharan    ,Low   
+CUS3149,Nichole Henry       ,micheal48@hotmail.com           ,9841523529,Butwal    ,Low   
+CUS3150,Crystal Ingram      ,longteresa@gmail.com            ,9836726767,Lalitpur  ,Low   
+CUS3151,Michael Strickland  ,markpatrick@gmail.com           ,9842862209,          ,Medium
+CUS3152,Bill Smith          ,joycecurtis@fernandez-wolf.com  ,9819774839,Bhaktapur ,Low   
+CUS3153,Johnny Lloyd        ,robert67@gmail.com              ,9894525678,Biratnagar,Medium
+CUS3154,Taylor Farmer       ,dwayne26@gmail.com              ,9861536717,Bhaktapur ,Low   
+CUS3155,Brittany Horton     ,erobbins@ramirez.org            ,9829806690,Kathmandu ,High  
+CUS3156,David Clark         ,campbellkelly@gmail.com         ,9824305904,Chitwan   ,Low   
+CUS3157,Richard Johnson     ,hesterjeffrey@kim.net           ,9879519112,Bhaktapur ,Low   
+CUS3158,William Gonzales    ,kparker@hotmail.com             ,9843446826,Pokhara   ,Low   
+CUS3159,James White         ,cjones@christensen-martin.com   ,9872363359,Dharan    ,High  
+CUS3160,Thomas Williams     ,cynthiafoster@smith-jenkins.net ,9869401199,Chitwan   ,Medium
+CUS3161,Sandy Castaneda     ,misty90@lambert.org             ,9883534128,Bhaktapur ,High  
+CUS3162,Bryan Hill          ,ucombs@ward.com                 ,9873709724,Bhaktapur ,Low   
+CUS3163,Jennifer Nelson     ,downsrobin@yahoo.com            ,9843183955,Butwal    ,Medium
+CUS3164,Alan Patel          ,laurenquinn@bauer.com           ,9879967676,Bhaktapur ,Medium
+CUS3165,Gary Arnold         ,pamela26@gmail.com              ,9846855845,Bhaktapur ,Low   
+CUS3166,Janice Jackson      ,aaronvazquez@pitts.org          ,9848349783,Biratnagar,Low   
+CUS3167,David Moreno        ,msingleton@hotmail.com          ,9852910691,Pokhara   ,Low   
+CUS3168,Elizabeth Marks     ,michelle70@williams-hart.biz    ,9841039390,Chitwan   ,Medium
+CUS3169,John Johnson        ,joel95@gmail.com                ,9838716269,Pokhara   ,Low   
+CUS3170,Samuel Golden       ,sabrinacarroll@leonard.com      ,9854410148,Bhaktapur ,Low   
+CUS3172,Rebecca Sullivan    ,ojackson@prince-kim.com         ,9888393811,Kathmandu ,High  
+CUS3173,Kimberly Becker     ,summerblake@hotmail.com         ,9887267850,Chitwan   ,Low   
+CUS3174,Dr. Stephanie Allen ,raymond11@carter.com            ,9857212267,Butwal    ,Medium
+CUS3175,Melvin Taylor       ,jamesbrown@wilson.com           ,9866240084,Biratnagar,Low   
+CUS3176,Melanie Cook        ,johnsonsarah@parsons.com        ,9846632757,Chitwan   ,Low   
+CUS3177,Scott Lee           ,moralesreginald@yahoo.com       ,9862191530,Dharan    ,Medium
+CUS3178,Pamela Delgado      ,benjaminescobar@hotmail.com     ,9864266464,Lalitpur  ,Medium
+CUS3179,Tonya Ramirez       ,gestrada@hotmail.com            ,9827129912,Kathmandu ,High  
+CUS3180,Steven Walton       ,youngcarmen@gmail.com           ,9889442503,Kathmandu ,Low   
+CUS3181,Nichole Moore       ,ashleydominguez@hotmail.com     ,9867527432,Lalitpur  ,High  
+CUS3182,Thomas Olson        ,glen04@hotmail.com              ,9834391257,Kathmandu ,Low   
+CUS3183,Penny Simmons       ,manuel75@gmail.com              ,9853936531,Biratnagar,Low   
+CUS3184,Raymond Graham      ,rhaley@hotmail.com              ,9855298556,Chitwan   ,Low   
+CUS3185,Karen Taylor        ,emitchell@hotmail.com           ,9866581473,Butwal    ,Medium
+CUS3186,Jonathan Wall       ,elizabeth20@riddle-woods.info   ,9873123515,Kathmandu ,Medium
+CUS3187,Brenda Compton      ,robinbailey@carpenter.biz       ,9816990811,Dharan    ,Low   
+CUS3188,Brandi Davis        ,daniel19@gmail.com              ,9819209801,Kathmandu ,Medium
+CUS3189,Stacy Stewart       ,bradleyrebecca@hotmail.com      ,9843189803,Biratnagar,Medium
+CUS3190,Peter Flores        ,vshannon@lopez.com              ,9893394260,Lalitpur  ,Low   
+CUS3191,Danny Miller        ,seanmorrison@hill.info          ,9873560289,Pokhara   ,Medium
+CUS3192,Emily Murphy        ,elizabeth64@barry-peck.com      ,9839254705,Bhaktapur ,Medium
+CUS3193,Rebecca Ward        ,woodphillip@hotmail.com         ,9859512272,Lalitpur  ,Medium
+CUS3194,Pamela Bond         ,stephaniehernandez@navarro.com  ,9825372341,Lalitpur  ,High  
+CUS3195,Elizabeth Medina    ,jjohnson@russo.net              ,9824508768,Kathmandu ,High  
+CUS3196,Kevin Brooks        ,douglashamilton@gilmore.info    ,9887282128,Chitwan   ,Low   
+CUS3197,Matthew Hurley      ,martinezcole@yahoo.com          ,9836619372,Pokhara   ,Medium
+CUS3198,Michael Mann        ,robertsdawn@yahoo.com           ,9894187049,Biratnagar,Low   
+CUS3199,Melody Green        ,jessicawhitaker@yahoo.com       ,9850477742,Pokhara   ,Medium
+CUS3200,David Wilson        ,browngina@gmail.com             ,9885958181,Kathmandu ,Low   

@@ -1,0 +1,199 @@
+policy_id,vehicle_id,customer_id,policy_type,start_date,end_date,premium_amount,insurer,policy_status
+POL1001,VEH2001,CUS3001,Comprehensive,2023/11/02,2024/11/01,1079,Himalayan Insurance      ,Active   
+POL1003,VEH2003,CUS3003,Comprehensive,2026/12/31,2025/01/01,3211.1,Nepal Secure Insurance   ,Active   
+POL1004,VEH2004,CUS3004,Comprehensive,2025/04/12,2026/04/12,675.1,Everest General Insurance,Expired  
+POL1005,VEH2005,CUS3005,Third-party  ,2025/06/02,2026/06/02,1170.2,Sagarmatha Insurance     ,Active   
+POL1006,VEH2006,CUS3006,Third-party  ,2023/08/18,2024/08/17,1231.3,Everest General Insurance,Active   
+POL1007,VEH2007,CUS3007,Third-party  ,2025/06/01,2026/06/01,3689.3,Everest General Insurance,Active   
+POL1008,VEH2008,CUS3008,Comprehensive,2024/04/07,2025/04/07,2157.6,Himalayan Insurance      ,Cancelled
+POL1009,VEH2009,CUS3009,Third-party  ,2026/03/09,2027/03/09,4085.4,Himalayan Insurance      ,Active   
+POL1010,VEH2010,CUS3010,Third-party  ,2025/01/10,2026/01/10,4851.8,Sagarmatha Insurance     ,Expired  
+POL1011,VEH2011,CUS3011,Third-party  ,2024/11/22,2025/11/22,1267.3,Nepal Secure Insurance   ,Active   
+POL1012,VEH2012,CUS3012,Comprehensive,2024/12/14,2025/12/14,642.1,Himalayan Insurance      ,Active   
+POL1013,VEH2013,CUS3013,Third-party  ,2025/04/11,2026/04/11,1911.6,Sagarmatha Insurance     ,Active   
+POL1014,VEH2014,CUS3014,Comprehensive,2025/09/08,2026/09/08,2346.7,Nepal Secure Insurance   ,Expired  
+POL1015,VEH2015,CUS3015,Comprehensive,2024/10/12,2025/10/12,3676,Sagarmatha Insurance     ,Active   
+POL1016,VEH2016,CUS3016,Third-party  ,2025/11/26,2026/11/26,2864.7,Everest General Insurance,Cancelled
+POL1017,VEH2017,CUS3017,Third-party  ,2025/03/04,2026/03/04,4604.6,Everest General Insurance,Active   
+POL1018,VEH2018,CUS3018,Third-party  ,2024/01/01,2024/12/31,3245.3,Sagarmatha Insurance     ,Cancelled
+POL1019,VEH2019,CUS3019,Third-party  ,2024/01/29,2025/01/28,3011.4,Sagarmatha Insurance     ,Cancelled
+POL1020,VEH2020,CUS3020,Third-party  ,2025/12/20,2026/12/20,3970.3,Sagarmatha Insurance     ,Expired  
+POL1021,VEH2021,CUS3021,Third-party  ,2024/06/17,2025/06/17,1926.7,Everest General Insurance,Active   
+POL1022,VEH2022,CUS3022,Third-party  ,2024/05/19,2025/05/19,1795,Nepal Secure Insurance   ,Expired  
+POL1023,VEH2023,CUS3023,Third-party  ,2025/09/06,2026/09/06,4182.7,Sagarmatha Insurance     ,Active   
+POL1024,VEH2024,CUS3024,Third-party  ,2024/12/02,2025/12/02,4798.9,Himalayan Insurance      ,Active   
+POL1025,VEH2025,CUS3025,Third-party  ,2025/10/27,2026/10/27,3451.9,Nepal Secure Insurance   ,Active   
+POL1026,VEH2026,CUS3026,Third-party  ,2026/04/29,2027/04/29,4698.6,Everest General Insurance,Active   
+POL1027,VEH2027,CUS3027,Comprehensive,2026/05/18,2027/05/18,1591.1,Sagarmatha Insurance     ,Expired  
+POL1028,VEH2028,CUS3028,Comprehensive,2024/08/15,2025/08/15,950.9,Everest General Insurance,Expired  
+POL1029,VEH2029,CUS3029,Comprehensive,2023/10/26,2024/10/25,3565.4,Sagarmatha Insurance     ,Active   
+POL1030,VEH2030,CUS3030,Comprehensive,2023/08/19,2024/08/18,2331.1,Nepal Secure Insurance   ,Active   
+POL1032,VEH2032,CUS3032,Comprehensive,2024/06/27,2025/06/27,4585.7,Himalayan Insurance      ,Expired  
+POL1033,VEH2033,CUS3033,Comprehensive,2024/06/30,2025/06/30,2908.2,Himalayan Insurance      ,Cancelled
+POL1034,VEH2034,CUS3034,Comprehensive,2025/08/08,2026/08/08,2380.5,Sagarmatha Insurance     ,Cancelled
+POL1035,VEH2035,CUS3035,Comprehensive,2025/10/17,2026/10/17,4987.3,Nepal Secure Insurance   ,Expired  
+POL1036,VEH2036,CUS3036,Comprehensive,2026/04/04,2027/04/04,4714.7,Everest General Insurance,Expired  
+POL1037,VEH2037,CUS3037,Comprehensive,2023/11/22,2024/11/21,1842.8,Himalayan Insurance      ,Cancelled
+POL1038,VEH2038,CUS3038,Third-party  ,2025/03/06,2026/03/06,1780.5,Nepal Secure Insurance   ,Expired  
+POL1039,VEH2039,CUS3039,Comprehensive,2023/06/15,2024/06/14,4329.8,Nepal Secure Insurance   ,Active   
+POL1040,VEH2040,CUS3040,Comprehensive,2025/01/26,2026/01/26,1988.1,Nepal Secure Insurance   ,Expired  
+POL1041,VEH2041,CUS3041,Comprehensive,2024/05/13,2025/05/13,563.4,Everest General Insurance,Expired  
+POL1042,VEH2042,CUS3042,Comprehensive,2024/05/28,2025/05/28,1289.7,Nepal Secure Insurance   ,Expired  
+POL1043,VEH2043,CUS3043,Third-party  ,2024/11/05,2025/11/05,890.3,Himalayan Insurance      ,Active   
+POL1044,VEH2044,CUS3044,Comprehensive,2024/10/06,2025/10/06,2648.5,Sagarmatha Insurance     ,Active   
+POL1045,VEH2045,CUS3045,Third-party  ,2025/01/03,2026/01/03,1559.8,Everest General Insurance,Cancelled
+POL1046,VEH2046,CUS3046,Third-party  ,2023/10/31,2024/10/30,3121.1,Himalayan Insurance      ,Active   
+POL1047,VEH2047,CUS3047,Third-party  ,2023/08/04,2024/08/03,3617.5,Himalayan Insurance      ,Expired  
+POL1048,VEH2048,CUS3048,Third-party  ,2025/04/27,2026/04/27,1880.6,Nepal Secure Insurance   ,Expired  
+POL1049,VEH2049,CUS3049,Third-party  ,2023/08/24,2024/08/23,3606.3,Everest General Insurance,Active   
+POL1050,VEH2050,CUS3050,Comprehensive,2025/09/29,2026/09/29,1486.1,Sagarmatha Insurance     ,Active   
+POL1051,VEH2051,CUS3051,Third-party  ,2023/09/07,2024/09/06,3864.8,Everest General Insurance,Active   
+POL1052,VEH2052,CUS3052,Third-party  ,2023/11/03,2024/11/02,3908.1,Sagarmatha Insurance     ,Expired  
+POL1053,VEH2053,CUS3053,Comprehensive,2024/10/09,2025/10/09,2864.8,Everest General Insurance,Active   
+POL1054,VEH2054,CUS3054,Comprehensive,2024/07/14,2025/07/14,777.9,Sagarmatha Insurance     ,Active   
+POL1055,VEH2055,CUS3055,Comprehensive,2025/06/12,2026/06/12,1240.4,Nepal Secure Insurance   ,Active   
+POL1056,VEH2056,CUS3056,Comprehensive,2026/01/20,2027/01/20,3726.1,Nepal Secure Insurance   ,Active   
+POL1057,VEH2057,CUS3057,Third-party  ,2025/02/03,2026/02/03,4139.1,Nepal Secure Insurance   ,Active   
+POL1058,VEH2058,CUS3058,Third-party  ,2024/03/16,2025/03/16,2555.6,Himalayan Insurance      ,Active   
+POL1059,VEH2059,CUS3059,Third-party  ,2023/09/29,2024/09/28,3754.8,Nepal Secure Insurance   ,Active   
+POL1060,VEH2060,CUS3060,Comprehensive,2025/11/14,2026/11/14,3856.1,Himalayan Insurance      ,Active   
+POL1061,VEH2061,CUS3061,Third-party  ,2027/06/01,2024/01/01,3651.7,Himalayan Insurance      ,Cancelled
+POL1062,VEH2062,CUS3062,Comprehensive,2026/01/12,2027/01/12,4937.6,Nepal Secure Insurance   ,Active   
+POL1063,VEH2063,CUS3063,Third-party  ,2025/06/10,2026/06/10,1309.9,Sagarmatha Insurance     ,Expired  
+POL1064,VEH2064,CUS3064,Third-party  ,2025/07/05,2026/07/05,2185.1,Nepal Secure Insurance   ,Active   
+POL1065,VEH2065,CUS3065,Third-party  ,2023/08/14,2024/08/13,2190.4,Sagarmatha Insurance     ,Expired  
+POL1066,VEH2066,CUS3066,Third-party  ,2025/10/31,2026/10/31,1033.8,Nepal Secure Insurance   ,Active   
+POL1067,VEH2067,CUS3067,Comprehensive,2024/06/22,2025/06/22,4256.7,Himalayan Insurance      ,Cancelled
+POL1068,VEH2068,CUS3068,Third-party  ,2023/11/22,2024/11/21,3530.8,Nepal Secure Insurance   ,Active   
+POL1069,VEH2069,CUS3069,Comprehensive,2024/12/28,2025/12/28,1613.8,Everest General Insurance,Active   
+POL1070,VEH2070,CUS3070,Comprehensive,2023/08/13,2024/08/12,4718.4,Himalayan Insurance      ,Active   
+POL1071,VEH2071,CUS3071,Third-party  ,2026/03/22,2027/03/22,3267.2,Himalayan Insurance      ,Active   
+POL1072,VEH2072,CUS3072,Comprehensive,2026/03/05,2027/03/05,954,Himalayan Insurance      ,Active   
+POL1073,VEH2073,CUS3073,Comprehensive,2025/03/12,2026/03/12,1601.3,Himalayan Insurance      ,Active   
+POL1074,VEH2074,CUS3074,Comprehensive,2024/04/28,2025/04/28,2928.9,Himalayan Insurance      ,Active   
+POL1075,VEH2075,CUS3075,Third-party  ,2023/05/29,2024/05/28,1553.7,Everest General Insurance,Active   
+POL1076,VEH2076,CUS3076,Third-party  ,2023/09/04,2024/09/03,1566.1,Sagarmatha Insurance     ,Cancelled
+POL1077,VEH2077,CUS3077,Comprehensive,2024/12/10,2025/12/10,2361,Everest General Insurance,Active   
+POL1078,VEH2078,CUS3078,Comprehensive,2023/06/23,2024/06/22,3317,Nepal Secure Insurance   ,Active   
+POL1079,VEH2079,CUS3079,Comprehensive,2024/09/30,2025/09/30,4875.3,Nepal Secure Insurance   ,Expired  
+POL1080,VEH2080,CUS3080,Third-party  ,2024/10/16,2025/10/16,3633.4,Nepal Secure Insurance   ,Active   
+POL1081,VEH2081,CUS3081,Third-party  ,2023/08/17,2024/08/16,1327.5,Nepal Secure Insurance   ,Active   
+POL1082,VEH2082,CUS3082,Comprehensive,2025/05/18,2026/05/18,1853.3,Sagarmatha Insurance     ,Expired  
+POL1083,VEH2083,CUS3083,Comprehensive,2024/07/04,2025/07/04,3030.7,Nepal Secure Insurance   ,Active   
+POL1084,VEH2084,CUS3084,Comprehensive,2024/01/11,2025/01/10,2247.9,Everest General Insurance,Active   
+POL1085,VEH2085,CUS3085,Comprehensive,2024/09/02,2025/09/02,4650,Everest General Insurance,Active   
+POL1086,VEH2086,CUS3086,Comprehensive,2024/10/05,2025/10/05,731.9,Nepal Secure Insurance   ,Expired  
+POL1087,VEH2087,CUS3087,Comprehensive,2025/09/04,2026/09/04,4431.3,Sagarmatha Insurance     ,Expired  
+POL1088,VEH2088,CUS3088,Comprehensive,2025/11/20,2026/11/20,2657.3,Everest General Insurance,Active   
+POL1089,VEH2089,CUS3089,Comprehensive,2023/07/05,2024/07/04,1453.1,Sagarmatha Insurance     ,Cancelled
+POL1090,VEH2090,CUS3090,Comprehensive,2025/04/12,2026/04/12,3861,Nepal Secure Insurance   ,Cancelled
+POL1091,VEH2091,CUS3091,Comprehensive,2024/10/14,2025/10/14,2284.8,Sagarmatha Insurance     ,UNKNOWN  
+POL1092,VEH2092,CUS3092,Third-party  ,2025/02/22,2026/02/22,2213,Everest General Insurance,Active   
+POL1093,VEH2093,CUS3093,Third-party  ,2023/07/23,2024/07/22,2807.7,Nepal Secure Insurance   ,Active   
+POL1094,VEH2094,CUS3094,Third-party  ,2026/02/28,2027/02/28,3927.3,Everest General Insurance,Cancelled
+POL1095,VEH2095,CUS3095,Third-party  ,2024/01/30,2025/01/29,1908.2,Himalayan Insurance      ,Active   
+POL1096,VEH2096,CUS3096,Comprehensive,2024/06/13,2025/06/13,3835.6,Himalayan Insurance      ,Active   
+POL1097,VEH2097,CUS3097,Third-party  ,2025/05/15,2026/05/15,1828.4,Sagarmatha Insurance     ,Active   
+POL1098,VEH2098,CUS3098,Third-party  ,2025/05/15,2026/05/15,3064.1,Sagarmatha Insurance     ,Active   
+POL1099,VEH2099,CUS3099,Third-party  ,2024/10/19,2025/10/19,1658,Nepal Secure Insurance   ,Cancelled
+POL1100,VEH2100,CUS3100,Third-party  ,2024/08/06,2025/08/06,2573.7,Everest General Insurance,Active   
+POL1101,VEH2101,CUS3101,Third-party  ,2024/11/06,2025/11/06,1328.2,Himalayan Insurance      ,Active   
+POL1102,VEH2102,CUS3102,Comprehensive,2024/06/14,2025/06/14,4753.4,Himalayan Insurance      ,Expired  
+POL1103,VEH2103,CUS3103,Third-party  ,2026/04/24,2027/04/24,1118.7,Sagarmatha Insurance     ,Active   
+POL1104,VEH2104,CUS3104,Comprehensive,2025/09/01,2026/09/01,541.1,Nepal Secure Insurance   ,Active   
+POL1105,VEH2105,CUS3105,Third-party  ,2023/12/28,2024/12/27,3466.8,Himalayan Insurance      ,Active   
+POL1106,VEH2106,CUS3106,Third-party  ,2023/08/30,2024/08/29,553.3,Everest General Insurance,Active   
+POL1107,VEH2107,CUS3107,Third-party  ,2024/06/19,2025/06/19,577.1,Nepal Secure Insurance   ,Expired  
+POL1108,VEH2108,CUS3108,Comprehensive,2023/11/19,2024/11/18,981.6,Himalayan Insurance      ,Active   
+POL1109,VEH2109,CUS3109,Comprehensive,2023/07/16,2024/07/15,1363.7,Everest General Insurance,Expired  
+POL1110,VEH2110,CUS3110,Third-party  ,2026/02/15,2027/02/15,4077.2,Himalayan Insurance      ,Active   
+POL1111,VEH2111,CUS3111,Third-party  ,2024/05/02,2025/05/02,2565.5,Sagarmatha Insurance     ,Cancelled
+POL1112,VEH2112,CUS3112,Comprehensive,2023/07/21,2024/07/20,1849.9,Himalayan Insurance      ,Expired  
+POL1113,VEH2113,CUS3113,Comprehensive,2025/06/01,2026/06/01,920.8,Nepal Secure Insurance   ,Active   
+POL1114,VEH2114,CUS3114,Third-party  ,2025/08/11,2026/08/11,752.5,Himalayan Insurance      ,Expired  
+POL1115,VEH2115,CUS3115,Comprehensive,2025/02/10,2026/02/10,2749.4,Nepal Secure Insurance   ,Expired  
+POL1116,VEH2116,CUS3116,Third-party  ,2025/12/01,2026/12/01,3046.3,Himalayan Insurance      ,Expired  
+POL1117,VEH2117,CUS3117,Comprehensive,2025/09/21,2026/09/21,1534,Nepal Secure Insurance   ,Active   
+POL1118,VEH2118,CUS3118,Comprehensive,2024/02/13,2025/02/12,3579.9,Everest General Insurance,Expired  
+POL1119,VEH2119,CUS3119,Comprehensive,2024/11/28,2025/11/28,1307.1,Everest General Insurance,Active   
+POL1120,VEH2120,CUS3120,Comprehensive,2023/09/30,2024/09/29,3141.7,Nepal Secure Insurance   ,Cancelled
+POL1121,VEH2121,CUS3121,UNKNOWN_TYPE ,2025/09/24,2026/09/24,1231,Sagarmatha Insurance     ,Active   
+POL1122,VEH2122,CUS3122,Third-party  ,2025/10/14,2026/10/14,3546.7,Everest General Insurance,Active   
+POL1123,VEH2123,CUS3123,Comprehensive,2023/07/27,2024/07/26,4057.2,Himalayan Insurance      ,Active   
+POL1124,VEH2124,CUS3124,Third-party  ,2026/05/16,2027/05/16,741.6,Nepal Secure Insurance   ,Active   
+POL1125,VEH2125,CUS3125,Comprehensive,2025/10/02,2026/10/02,2032.7,Nepal Secure Insurance   ,Cancelled
+POL1126,VEH2126,CUS3126,Third-party  ,2024/07/14,2025/07/14,633.3,Everest General Insurance,Expired  
+POL1127,VEH2127,CUS3127,Third-party  ,2024/02/11,2025/02/10,2707.7,Everest General Insurance,Active   
+POL1128,VEH2128,CUS3128,Third-party  ,2024/08/30,2025/08/30,2443.3,Nepal Secure Insurance   ,Active   
+POL1129,VEH2129,CUS3129,Third-party  ,2026/04/10,2027/04/10,4091.2,Himalayan Insurance      ,Active   
+POL1130,VEH2130,CUS3130,Comprehensive,2026/05/16,2027/05/16,2210,Sagarmatha Insurance     ,Expired  
+POL1131,VEH2131,CUS3131,Third-party  ,2026/02/15,2027/02/15,2123.2,Himalayan Insurance      ,Active   
+POL1132,VEH2132,CUS3132,Third-party  ,2024/09/07,2025/09/07,2501.3,Everest General Insurance,Active   
+POL1133,VEH2133,CUS3133,Comprehensive,2024/01/12,2025/01/11,1343.3,Nepal Secure Insurance   ,Active   
+POL1134,VEH2134,CUS3134,Third-party  ,2026/04/12,2027/04/12,964.8,Himalayan Insurance      ,Active   
+POL1135,VEH2135,CUS3135,Comprehensive,2023/07/31,2024/07/30,3186.2,Everest General Insurance,Expired  
+POL1136,VEH2136,CUS3136,Comprehensive,2023/11/28,2024/11/27,1813.3,Nepal Secure Insurance   ,Expired  
+POL1137,VEH2137,CUS3137,Comprehensive,2023/10/10,2024/10/09,3073.8,Sagarmatha Insurance     ,Expired  
+POL1138,VEH2138,CUS3138,Comprehensive,2023/09/09,2024/09/08,1124.8,Everest General Insurance,Active   
+POL1139,VEH2139,CUS3139,Comprehensive,2025/01/25,2026/01/25,784.7,Nepal Secure Insurance   ,Active   
+POL1140,VEH2140,CUS3140,Third-party  ,2024/02/20,2025/02/19,2679,Himalayan Insurance      ,Active   
+POL1141,VEH2141,CUS3141,Comprehensive,2026/02/12,2027/02/12,3744.1,Nepal Secure Insurance   ,Active   
+POL1142,VEH2142,CUS3142,Comprehensive,2024/12/04,2025/12/04,2560.4,Sagarmatha Insurance     ,Active   
+POL1143,VEH2143,CUS3143,Third-party  ,2025/05/17,2026/05/17,1995,Nepal Secure Insurance   ,Expired  
+POL1144,VEH2144,CUS3144,Third-party  ,2024/07/12,2025/07/12,2481,Nepal Secure Insurance   ,Expired  
+POL1145,VEH2145,CUS3145,Comprehensive,2024/12/01,2025/12/01,1852,Sagarmatha Insurance     ,Active   
+POL1146,VEH2146,CUS3146,Comprehensive,2025/03/31,2026/03/31,4840.6,Everest General Insurance,Active   
+POL1147,VEH2147,CUS3147,Third-party  ,2024/04/01,2025/04/01,4854.9,Sagarmatha Insurance     ,Active   
+POL1148,VEH2148,CUS3148,Third-party  ,2026/05/08,2027/05/08,4174.2,Nepal Secure Insurance   ,Active   
+POL1149,VEH2149,CUS3149,Comprehensive,2023/08/14,2024/08/13,3165,Sagarmatha Insurance     ,Expired  
+POL1150,VEH2150,CUS3150,Comprehensive,2024/10/23,2025/10/23,4788.5,Nepal Secure Insurance   ,Cancelled
+POL1151,VEH2151,CUS3151,Comprehensive,2025/05/03,2026/05/03,2473.1,UNKNOWN                  ,Expired  
+POL1152,VEH2152,CUS3152,Comprehensive,2023/06/25,2024/06/24,4185.4,Nepal Secure Insurance   ,Expired  
+POL1153,VEH2153,CUS3153,Comprehensive,2024/01/09,2025/01/08,3350,Sagarmatha Insurance     ,Active   
+POL1154,VEH2154,CUS3154,Comprehensive,2025/12/24,2026/12/24,3718.6,Nepal Secure Insurance   ,Active   
+POL1155,VEH2155,CUS3155,Third-party  ,2024/12/10,2025/12/10,3120.1,Nepal Secure Insurance   ,Active   
+POL1156,VEH2156,CUS3156,Third-party  ,2024/09/10,2025/09/10,3657.3,Himalayan Insurance      ,Active   
+POL1157,VEH2157,CUS3157,Comprehensive,2026/01/11,2027/01/11,3459.2,Everest General Insurance,Active   
+POL1158,VEH2158,CUS3158,Comprehensive,2026/01/03,2027/01/03,3034.5,Nepal Secure Insurance   ,Cancelled
+POL1159,VEH2159,CUS3159,Third-party  ,2023/08/24,2024/08/23,4845.7,Nepal Secure Insurance   ,Active   
+POL1160,VEH2160,CUS3160,Comprehensive,2026/02/06,2027/02/06,1664.3,Sagarmatha Insurance     ,Active   
+POL1161,VEH2161,CUS3161,Third-party  ,2025/10/08,2026/10/08,2583.8,Sagarmatha Insurance     ,Active   
+POL1162,VEH2162,CUS3162,Comprehensive,2025/09/21,2026/09/21,2672.5,Everest General Insurance,Active   
+POL1163,VEH2163,CUS3163,Comprehensive,2024/10/13,2025/10/13,1022.3,Sagarmatha Insurance     ,Active   
+POL1164,VEH2164,CUS3164,Third-party  ,2025/10/12,2026/10/12,2549,Sagarmatha Insurance     ,Active   
+POL1165,VEH2165,CUS3165,Third-party  ,2024/04/10,2025/04/10,2642.7,Nepal Secure Insurance   ,Expired  
+POL1166,VEH2166,CUS3166,Third-party  ,2023/07/13,2024/07/12,1935.1,Everest General Insurance,Active   
+POL1167,VEH2167,CUS3167,Comprehensive,2025/07/06,2026/07/06,601.6,Everest General Insurance,Expired  
+POL1168,VEH2168,CUS3168,Comprehensive,2023/08/26,2024/08/25,4684.6,Sagarmatha Insurance     ,Active   
+POL1169,VEH2169,CUS3169,Comprehensive,2025/12/26,2026/12/26,1989.5,Nepal Secure Insurance   ,Cancelled
+POL1170,VEH2170,CUS3170,Comprehensive,2024/09/19,2025/09/19,4089.9,Sagarmatha Insurance     ,Active   
+POL1171,VEH2171,CUS3171,Third-party  ,2025/01/15,2026/01/15,2280.1,Sagarmatha Insurance     ,Active   
+POL1172,VEH2172,CUS3172,Third-party  ,2024/03/30,2025/03/30,2249.8,Sagarmatha Insurance     ,Active   
+POL1173,VEH2173,CUS3173,Comprehensive,2025/12/20,2026/12/20,3098.1,Sagarmatha Insurance     ,Active   
+POL1174,VEH2174,CUS3174,Comprehensive,2024/04/03,2025/04/03,2559,Everest General Insurance,Expired  
+POL1175,VEH2175,CUS3175,Third-party  ,2024/08/08,2025/08/08,2874.7,Everest General Insurance,Active   
+POL1176,VEH2176,CUS3176,Third-party  ,2025/03/03,2026/03/03,3141.5,Everest General Insurance,Active   
+POL1177,VEH2177,CUS3177,Third-party  ,2024/08/24,2025/08/24,3278.1,Everest General Insurance,Cancelled
+POL1178,VEH2178,CUS3178,Comprehensive,2024/05/09,2025/05/09,3524.5,Everest General Insurance,Active   
+POL1179,VEH2179,CUS3179,Third-party  ,2026/05/13,2027/05/13,1026.3,Everest General Insurance,Expired  
+POL1180,VEH2180,CUS3180,Third-party  ,2025/12/07,2026/12/07,2382.1,Sagarmatha Insurance     ,Active   
+POL1181,VEH2181,CUS3181,Third-party  ,2024/04/08,2025/04/08,1335.9,Sagarmatha Insurance     ,Active   
+POL1182,VEH2182,CUS3182,Third-party  ,2023/10/19,2024/10/18,1799.8,Sagarmatha Insurance     ,Active   
+POL1183,VEH2183,CUS3183,Third-party  ,2023/11/12,2024/11/11,3287.3,Everest General Insurance,Cancelled
+POL1184,VEH2184,CUS3184,Third-party  ,2023/09/16,2024/09/15,1114.4,Nepal Secure Insurance   ,Cancelled
+POL1185,VEH2185,CUS3185,Third-party  ,2024/03/05,2025/03/05,2341.1,Nepal Secure Insurance   ,Active   
+POL1186,VEH2186,CUS3186,Third-party  ,2024/04/20,2025/04/20,2699.2,Himalayan Insurance      ,Active   
+POL1187,VEH2187,CUS3187,Comprehensive,2025/08/13,2026/08/13,1814.4,Everest General Insurance,Active   
+POL1188,VEH2188,CUS3188,Third-party  ,2026/04/27,2027/04/27,1256.9,Nepal Secure Insurance   ,Active   
+POL1189,VEH2189,CUS3189,Third-party  ,2023/12/30,2024/12/29,2973.8,Himalayan Insurance      ,Active   
+POL1190,VEH2190,CUS3190,Third-party  ,2024/04/09,2025/04/09,3988,Everest General Insurance,Active   
+POL1191,VEH2191,CUS3191,Comprehensive,2025/04/01,2026/04/01,3920,Nepal Secure Insurance   ,Active   
+POL1192,VEH2192,CUS3192,Third-party  ,2025/03/22,2026/03/22,960.9,Sagarmatha Insurance     ,Active   
+POL1193,VEH2193,CUS3193,Comprehensive,2025/06/21,2026/06/21,2523.8,Everest General Insurance,Expired  
+POL1194,VEH2194,CUS3194,Comprehensive,2023/07/28,2024/07/27,2475.8,Himalayan Insurance      ,Expired  
+POL1195,VEH2195,CUS3195,Comprehensive,2025/03/06,2026/03/06,1444.5,Everest General Insurance,Expired  
+POL1196,VEH2196,CUS3196,Third-party  ,2024/02/02,2025/02/01,1246.9,Sagarmatha Insurance     ,Expired  
+POL1197,VEH2197,CUS3197,Comprehensive,2026/02/14,2027/02/14,4124.5,Everest General Insurance,Active   
+POL1198,VEH2198,CUS3198,Comprehensive,2026/03/08,2027/03/08,1956.4,Everest General Insurance,Active   
+POL1199,VEH2199,CUS3199,Third-party  ,2024/11/28,2025/11/28,4785.8,Himalayan Insurance      ,Active   
+POL1200,VEH2200,CUS3200,Third-party  ,2024/11/15,2025/11/15,4634.5,Everest General Insurance,Expired  

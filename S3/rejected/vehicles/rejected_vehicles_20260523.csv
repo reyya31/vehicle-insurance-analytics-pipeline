@@ -1,0 +1,3 @@
+vehicle_id,registration_no,vehicle_type,make,model,manufacture_year,engine_cc
+VEH2002,             ,BIKE ,YAMAHA       ,FZ     ,2018,2200
+VEH2041,             ,TRUCK,EICHER       ,PRO    ,2022,2956

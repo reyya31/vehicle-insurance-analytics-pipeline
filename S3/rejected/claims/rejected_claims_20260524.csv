@@ -1,0 +1,5 @@
+claim_id,policy_id,claim_date,claim_type,claim_amount,approved_amount,claim_status
+CLM4002,POL1174,2025-11-14,Theft   ,-15000,12656.5,Settled 
+CLM4003,POL1161,2026-03-01,Theft   ,3100.8,1960.9,
+CLM4021,POL1077,2025-04-17,Accident,-8500,857.5,Settled 
+CLM4041,POL1062,2026-05-12,Accident,6410.3,2804.4,
